@@ -3,6 +3,7 @@
 
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Nexcent</title>
     <link rel="stylesheet" href="style.css">
 </head>
@@ -14,7 +15,10 @@
             <img src="Photos/Icon.png" alt="Logo">
             <h2>Nexcent</h2>
         </div>
-        <div class="Tabs">
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+
+        <div class="Tabs" id="navMenu">
             <div class="tabs">
                 <a href="#">Home</a>
                 <a href="#">features</a>
@@ -26,7 +30,6 @@
             <button class="btn">Register</button>
         </div>
     </nav>
-
     <section class="hero">
         <div class="hero-text">
             <h1>Lessons and insights <br> <span>from 8 years</span></h1>
@@ -108,7 +111,7 @@
             <div class="box">
                 <img src="Photos/Icon (4).png" alt="Members icon">
                 <div>
-                    <h3>2,245,341</h3>
+                    <h3 class="counter" data-target="2245341">0</h3>
                     <p>Members</p>
                 </div>
             </div>
@@ -116,7 +119,7 @@
             <div class="box">
                 <img src="Photos/Icon (5).png" alt="Clubs icon">
                 <div>
-                    <h3>46,328</h3>
+                    <h3 class="counter" data-target="46328">0</h3>
                     <p>Clubs</p>
                 </div>
             </div>
@@ -124,7 +127,7 @@
             <div class="box">
                 <img src="Photos/Icon (7).png" alt="Booking icon">
                 <div>
-                    <h3>828,867</h3>
+                    <h3 class="counter" data-target="828867">0</h3>
                     <p>Event Bookings</p>
                 </div>
             </div>
@@ -132,7 +135,7 @@
             <div class="box">
                 <img src="Photos/Icon (6).png" alt="payment icon">
                 <div>
-                    <h3>1,926,436</h3>
+                    <h3 class="counter" data-target="1926436">0</h3>
                     <p>Payments</p>
                 </div>
             </div>
@@ -266,14 +269,14 @@
                     <h4>Stay up to date</h4>
                     <div class="subscribe">
                         <input type="email" placeholder="Your email address">
-                        <button>&#x27A5;</button>
+                        <button type="send">&#x27A5; </button>
                     </div>
                 </div>
             </div>
 
         </div>
     </footer>
-
+    <script src="script.Js"></script>
 </body>
 
 </html>

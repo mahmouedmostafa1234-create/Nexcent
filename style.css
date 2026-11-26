@@ -670,8 +670,299 @@ letter-spacing: 0%;
     cursor: pointer;
 }
 
+img {
+    max-width: 100%;
+    height: auto;
+}
 
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 28px;
+    color: #263238;
+    cursor: pointer;
+    line-height: 1;
+    transition: transform 0.3s ease;
+}
 
+@media (max-width: 1024px) {
 
+    .navbar {
+        flex-wrap: wrap;
+        padding: 15px 40px;
+    }
+    .menu-toggle {
+        display: block;
+    }
+        .Tabs {
+        display: flex;              
+        flex-direction: column;
+        width: 100%;
+        gap: 15px;
+        margin-top: 0;
+        padding: 0;
+        border-top: 1px solid transparent;
+
+        max-height: 0;
+        opacity: 0;
+        overflow: hidden;
+        visibility: hidden;
+        transform: translateY(-10px);
+
+        transition:
+            max-height 0.4s ease,
+            opacity 0.3s ease,
+            transform 0.3s ease,
+            padding 0.4s ease,
+            margin-top 0.4s ease,
+            visibility 0s linear 0.4s; 
+    }
+
+    .Tabs.open {
+        max-height: 500px;
+        opacity: 1;
+        visibility: visible;
+        transform: translateY(0);
+        padding: 15px 0 5px;
+        margin-top: 10px;
+        border-top: 1px solid #eee;
+
+        transition:
+            max-height 0.4s ease,
+            opacity 0.3s ease 0.1s,
+            transform 0.3s ease 0.1s,
+            padding 0.4s ease,
+            margin-top 0.4s ease,
+            visibility 0s;
+    }
+    .tabs {
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+        width: 100%;
+    }
+    .tabs a {
+        font-size: 16px;
+        padding: 6px 0;
+    }
+
+    .hero {
+        padding: 50px 40px;
+        gap: 40px;
+    }
+
+    .clients {
+        padding: 40px;
+    }
+
+    .features {
+        padding: 50px 40px;
+    }
+    .cards {
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 0;
+    }
+
+    .calender {
+        padding: 50px 40px;
+        gap: 30px;
+    }
+
+    .helping {
+        padding: 50px 40px;
+    }
+    .info {
+        width: 55%;
+    }
+
+    .coustmer {
+        padding: 30px 40px;
+        gap: 30px;
+    }
+
+    .blog-card {
+        margin-bottom: 50px; 
+    }
+
+    .footer {
+        padding: 40px;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .navbar {
+        padding: 15px 20px;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 40px 20px;
+        gap: 30px;
+    }
+    .hero-text h1 {
+        font-size: 32px;
+        line-height: 40px;
+    }
+    .hero-text p {
+        font-size: 14px;
+        line-height: 22px;
+    }
+    .hero-img img {
+        width: 100%;
+        max-width: 300px;
+        height: auto;
+    }
+
+    .clients {
+        padding: 30px 20px;
+    }
+    .logos {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .features {
+        padding: 40px 20px;
+    }
+    .features p {
+        font-size: 14px;
+        line-height: 22px;
+        height: auto;
+    }
+    .cards {
+        flex-direction: column;
+        align-items: center;
+    }
+    .card {
+        width: 100%;
+        max-width: 350px;
+    }
+    .card p {
+        font-size: 14px;
+        line-height: 22px;
+    }
+
+    .unlock,
+    .calender {
+        flex-direction: column;
+        text-align: center;
+        padding: 40px 20px;
+    }
+    .unlock-right,
+    .calender-right {
+        max-width: 100%;
+    }
+    .unlock-right p,
+    .calender-right p {
+        font-size: 14px;
+        line-height: 22px;
+    }
+
+    .helping {
+        flex-direction: column;
+        text-align: center;
+        padding: 40px 20px;
+        gap: 30px;
+    }
+    .info {
+        width: 100%;
+    }
+    .box {
+        justify-content: flex-start;
+        text-align: left;
+    }
+    .helping-text p,
+    .box p {
+        font-size: 14px;
+        line-height: 22px;
+    }
+
+    .coustmer {
+        flex-direction: column;
+        text-align: center;
+        padding: 40px 20px;
+    }
+    .coustmer-right {
+        max-width: 100%;
+    }
+    .coustmer-right p {
+        font-size: 14px;
+        line-height: 22px;
+    }
+    .coustmer .logos {
+        justify-content: center;
+    }
+
+    .blog {
+        padding: 40px 20px;
+    }
+    .blog p {
+        font-size: 14px;
+        line-height: 22px;
+    }
+    .blog-cards {
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+    }
+    .blog-card {
+        width: 100%;
+        max-width: 320px;
+    }
+
+    .cta {
+        padding: 50px 20px;
+    }
+    .cta h2 {
+        font-size: 28px;
+        line-height: 36px;
+    }
+
+    .footer {
+        padding: 40px 20px;
+    }
+    .footer-container {
+        flex-direction: column;
+        gap: 30px;
+    }
+    .footer-links {
+        flex-direction: column;
+        gap: 30px;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero-text h1 {
+        font-size: 26px;
+        line-height: 34px;
+    }
+    .features h2,
+    .unlock-right h2,
+    .calender-right h2,
+    .helping-text h2,
+    .helping-text span,
+    .blog h2 {
+        font-size: 22px;
+        line-height: 28px;
+    }
+    .info {
+        grid-template-columns: 1fr;
+    }
+    .logos img {
+        width: 30px;
+    }
+    .cta h2 {
+        font-size: 24px;
+        line-height: 32px;
+    }
+    .btn,
+    .btn-2 {
+        width: 100%;
+    }
+}
 
     
